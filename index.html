@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    
+<div class="game-container">
+        <h1>Piedra, Papel o Tijera</h1>
+        <span>atrevete si puedes ganar!!</span>
+        
+        <div class="choices">
+            <button onclick="play('piedra')">🪨 Piedra</button>
+            <button onclick="play('papel')">📄 Papel</button>
+            <button onclick="play('tijera')">✂️ Tijera</button>
+        </div>
+
+        <div class="result-area">
+            <p id="user-choice">Tú elegiste: -</p>
+            <p id="computer-choice">La PC eligió: -</p>
+            <h2 id="outcome">¡Haz tu jugada!</h2>
+        </div>
+        
+        <div class="score">
+            <p>Jugador: <span id="user-score">0</span> | PC: <span id="computer-score">0</span></p>
+        </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
