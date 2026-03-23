@@ -32,4 +32,6 @@ function play(userChoice) {
     // Actualizar marcador
     document.getElementById('user-score').innerText = userScore;
     document.getElementById('computer-score').innerText = computerScore;
+
+    // fin del programa
 }
